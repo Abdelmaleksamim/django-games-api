@@ -54,7 +54,7 @@ Before installing the project, make sure you have:
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Abdelmaleksamim/django-games-api.git
 cd TP2Project
 ```
 
